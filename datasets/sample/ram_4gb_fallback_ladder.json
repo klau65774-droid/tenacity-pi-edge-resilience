@@ -1,0 +1,99 @@
+{
+  "id": "ram_4gb_fallback_ladder",
+  "title": "4 GB RAM Tier Fallback",
+  "category": "4 GB Budget",
+  "policy": {
+    "max_ai_ram_mb": 2560,
+    "thermal_warn_c": 75.0,
+    "thermal_critical_c": 80.0,
+    "max_attempts": 4,
+    "base_backoff_ms": 120,
+    "max_backoff_ms": 1600,
+    "breaker_failure_threshold": 3,
+    "breaker_reset_ms": 1500,
+    "retry_budget_ratio": 0.2,
+    "wal_batch_size": 4,
+    "sqlite_busy_timeout_ms": 5000,
+    "enable_tier_fallback": true
+  },
+  "faults": {
+    "inject_power_loss_at_index": null,
+    "inject_outage_start_index": null,
+    "inject_outage_length": 0,
+    "inject_ram_pressure_mb": 1100,
+    "inject_thermal_spike_c": null,
+    "inject_duplicate_delivery_index": null
+  },
+  "calls": [
+    {
+      "id": "r0",
+      "label": "HeavySLM #1",
+      "timestamp_ms": 100,
+      "operation_kind": "ai_inference",
+      "model_tier": "HeavySLM",
+      "model_ram_mb": 1920,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "r1",
+      "label": "HeavySLM #2",
+      "timestamp_ms": 300,
+      "operation_kind": "ai_inference",
+      "model_tier": "HeavySLM",
+      "model_ram_mb": 1920,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 1,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "r2",
+      "label": "TinyVLM #3",
+      "timestamp_ms": 500,
+      "operation_kind": "ai_inference",
+      "model_tier": "TinyVLM",
+      "model_ram_mb": 680,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "r3",
+      "label": "Heuristic #4",
+      "timestamp_ms": 700,
+      "operation_kind": "ai_inference",
+      "model_tier": "Heuristic",
+      "model_ram_mb": 96,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "r4",
+      "label": "Heuristic #5",
+      "timestamp_ms": 900,
+      "operation_kind": "ai_inference",
+      "model_tier": "Heuristic",
+      "model_ram_mb": 96,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    }
+  ]
+}

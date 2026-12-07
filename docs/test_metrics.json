@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "verification_status": "evaluated",
+  "overall_pass": true,
+  "generated_at": "2026-12-07T08:59:47Z",
+  "provenance": {
+    "upstream_commit": "72a0d432ffbd14ef7f5d8d41798a3c296db53cfd",
+    "upstream_meta_verified": true,
+    "sealed_datasets_external": true,
+    "sealed_dataset_count": 20,
+    "sealed_dataset_sha256": {
+      "policies/dapr_cfg_kafka.yaml": "ecd95598:e3b6f700:1f0766f8:ca987b66:8ff5f8d6:94a77171:7d1b9b1a:543afbbd",
+      "policies/dapr_cfg_kafka_grpc.yaml": "5b544aed:5c1ab790:c65f678c:ea6f8b5a:2643d22a:7d2b140d:095751f0:02cdb925",
+      "policies/dapr_cfg_pubsub.yaml": "539c8404:cee2302b:ddc3e4e8:d6901ea7:7b061d77:f23d6734:a6738a55:ca72632e",
+      "policies/dapr_cfg_redis.yaml": "84b4221d:1660422c:ee31c8d0:8743da08:bc4965ed:3ba23934:9aa31d82:2f8534df",
+      "policies/dapr_cfg_resiliency.yaml": "bba3133f:e5a755e7:1381fcd9:48671d1a:6b200ca4:4079bf6a:b526f4d2:3e0b7748",
+      "policies/dapr_cfg_servicebus.yaml": "71a350ea:619f8dd8:caa067e8:eb698890:0a52d34c:973f3597:8170cd97:e94ba0a0",
+      "policies/dapr_crd_resiliency.yaml": "62ca4e10:fd61793f:44265a38:64f2863c:f55508a6:81ac6895:08262257:deb51356",
+      "policies/dapr_testdata_resiliency.yaml": "2aa02ccc:09c56705:9520288d:f2f127fa:3807f574:aa695006:7e5e26a4:c9c7b9a0",
+      "policies/dapr_testdata_scoped.yaml": "50677acc:86378592:be032077:e275c663:b9494519:44b2dea2:78c13c4d:89ce36da",
+      "policies/r4j_commons_resilience.yaml": "f66bbef9:250dd4c7:04771f9b:9d8bf62b:5e3d88cb:7ef6d8a1:421e5e40:1ce064c0",
+      "policies/r4j_sb3_application.yaml": "ce3b229c:380ffadf:1c66699e:876966ab:7fb3d177:eada6e69:4923af48:3e8d808c",
+      "policies/r4j_sb4_application.yaml": "90cad569:b7032e3b:0e87dba4:6ca33663:03d467d2:5d6c1482:bfa53ba9:5f5a03c2",
+      "smd/machine-1-2.label.txt": "c2dbb3e4:f89c9eb4:8f30fd1d:dae48b80:e7ae7ad7:ca9abf2f:fd71b655:7ef2bb20",
+      "smd/machine-1-2.txt": "f409991a:f7c049d3:f286a8cf:89dc2fa9:9114bea8:753f6c3a:ea4bd24c:b03eb015",
+      "smd/machine-1-3.label.txt": "755d5717:96256821:72ae85f9:483749cf:f576ff32:82d0af29:4271a40a:b6ea7b28",
+      "smd/machine-1-3.txt": "f3c134d4:5ffa7aed:66587dba:89311139:6c8c7ea3:b6fa7f76:895955b2:6b1a75ef",
+      "smd/machine-1-4.label.txt": "a470a3f7:b66ec3d0:80fc5ee3:d9565e0f:3bfcfa16:a1650259:f7717363:27fa9a8b",
+      "smd/machine-1-4.txt": "98ade00e:57eac63e:8f81a506:a8e84880:3b585908:35ab2b3c:f53d1f04:59900bd3",
+      "smd/machine-1-5.label.txt": "e7e2e611:e12b5e9e:2558ed95:5ad271f1:f408fbdd:7fbbfdfc:72eb745a:de567815",
+      "smd/machine-1-5.txt": "98b8979f:21b4b68c:7308f38d:d093b9bf:f4275814:57836510:3c692f28:f60f61c5"
+    },
+    "metrics_sha256": "a886c271:45f93725:02601b6a:a4d3acee:671919f0:28d7d7c3:771c69d7:1f016c98"
+  },
+  "evaluated_source_hashes": {
+    "backend/pi_edge_resilience/api.py": "b010bc2ebe2a67f54e16e9347c4d9cfe21a75792187e65fc4c1b51ffadf718ea",
+    "backend/pi_edge_resilience/api_models.py": "94d4780b00998f16c22758dc7aa3287761127db3ec5f1220a1b16b8387b7d0b5",
+    "backend/pi_edge_resilience/benchmark_provenance.py": "e5c59eac137f556f2e173668785a4cef816c12220ce5f6018aebb816bbeb87e7",
+    "backend/pi_edge_resilience/config.py": "d6e784a00760546574c3c4bccf8d96cbc03e53c01de422e4fed704dbc4b35ca9",
+    "backend/pi_edge_resilience/errors.py": "873eecf2649393e11ddd466e2d93430c2d7f4a29f0e58522238ee174f64033c1",
+    "backend/pi_edge_resilience/lab_simulator.py": "44857a7cda27086e2f33c4183e0fe0cf66ad3b181ec5281205e8a34156344c5a",
+    "backend/pi_edge_resilience/policy_yaml.py": "8b527e3b78db83d56e1ab9a9c750b1725bef602d1e43274dab70741b24c3b9a7",
+    "backend/pi_edge_resilience/presets.py": "1df830a6b336516af2bd45dca8169f3403168524bec7e01c47ec0b89ba97eac8",
+    "backend/pi_edge_resilience/resilience_runtime.py": "4d48f93342bef7c32dc4ef58fd92af9234049dc8d5081f825aa99cd1489f124f",
+    "backend/pi_edge_resilience/security.py": "5136b67a5bafba2b9a264dd2dc56c7bfc5c7daf35606b2259cc9e1bcfda99e9a",
+    "backend/pi_edge_resilience/service.py": "5fab5f82249307b8174ac34cd5915cbdaf159a7867c40c14805c0d7103856021",
+    "backend/pi_edge_resilience/upstream_bridge.py": "4ebb661b45a431c975b650e8bd5f1c93e18afb8ed90caa2e5c81b6e33f319595",
+    "benchmarks/run_sealed_benchmarks.py": "6071580be437d9fe2488160c467efad68c364d0c59ad03d0e2c602619ac5b6d4"
+  },
+  "ci_gates": {
+    "upstream_provenance_verified": true,
+    "tier1_policy_guard_100pct": true,
+    "tier1_zero_unexpected_errors": true,
+    "tier1_smd_zero_oom_and_storm_cut": true,
+    "tier2_power_loss_100pct_recovery": true,
+    "tier2_adversarial_zero_guard_vulns": true,
+    "tier3_wal_commit_reduction_ge_70pct": true,
+    "tier3_wal_clean_parity_verified": true,
+    "tier3_dos_bounds_100pct": true,
+    "tier3_redaction_100pct_recall_0pct_fpr": true
+  },
+  "tier1_resilience_conformance": {
+    "policy_specs_total": 12,
+    "upstream_supported_pct": 0.0,
+    "guard_supported_pct": 100.0,
+    "unexpected_errors": 0,
+    "latency_paired_cases": 8,
+    "upstream_p95_ms": 8.198,
+    "guard_p95_ms": 69.361,
+    "smd_machines_total": 4,
+    "smd_total_rows_scanned": 94810,
+    "smd_windows_evaluated": 40,
+    "smd_upstream_passed": 10,
+    "smd_guard_passed": 40,
+    "smd_upstream_oom_breaches": 120,
+    "smd_guard_oom_breaches": 0,
+    "smd_upstream_total_attempts": 848,
+    "smd_guard_total_attempts": 415,
+    "smd_storm_attempt_reduction_pct": 51.06,
+    "suites": [
+      {
+        "suite": "dapr_resilience4j_policy_specs",
+        "license": "Apache-2.0",
+        "total": 12,
+        "upstream_passed": 0,
+        "guard_passed": 12,
+        "upstream_unexpected_errors": 0,
+        "guard_unexpected_errors": 0,
+        "upstream_pass_rate_pct": 0.0,
+        "guard_pass_rate_pct": 100.0,
+        "detail": "12 bounded YAML projections \u00b7 8 warm alternating paired adapter timings"
+      },
+      {
+        "suite": "omnianomaly_smd_fault_windows",
+        "license": "MIT",
+        "total": 40,
+        "upstream_passed": 10,
+        "guard_passed": 40,
+        "upstream_unexpected_errors": 0,
+        "guard_unexpected_errors": 0,
+        "upstream_pass_rate_pct": 25.0,
+        "guard_pass_rate_pct": 100.0,
+        "detail": "94,810 production telemetry rows \u00b7 51.06% retry reduction \u00b7 0 OOM"
+      }
+    ]
+  },
+  "tier2_pi4b_faults": {
+    "power_loss_recovery_pct": 100.0,
+    "storm_breaker_protection_pct": 100.0,
+    "thermal_fail_safe_pct": 100.0,
+    "ram_4gb_zero_oom_pct": 100.0,
+    "pickle_and_idempotency_pct": 100.0,
+    "upstream_vuln_count": 13,
+    "guard_vuln_count": 0,
+    "cases": [
+      {
+        "case_id": "retry_storm_breaker",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "power_loss_dlq_outbox",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "ram_4gb_fallback_ladder",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "thermal_80c_backoff_trip",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "non_idempotent_duplicate_guard",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "poison_payload_and_pickle_gate",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "unbounded_backoff_dos_cap",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "clean_transient_parity",
+        "upstream_safe": true,
+        "guard_safe": true
+      },
+      {
+        "case_id": "thermal_latch_on_rejected_payload",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "pickle_proto4_format_gate",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "yaml_python_tag_gate",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "rfc8259_infinity_rejection",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "wal_checkpoint_rewind_guard",
+        "upstream_safe": false,
+        "guard_safe": true
+      },
+      {
+        "case_id": "extreme_ram_exhaustion_shed",
+        "upstream_safe": false,
+        "guard_safe": true
+      }
+    ]
+  },
+  "tier3_wal_and_redaction": {
+    "wal_commit_reduction_pct": 76.86,
+    "wal_crash_recovery_pct": 100.0,
+    "wal_recovery_verified": true,
+    "wal_upstream_recovery_pct": 100.0,
+    "wal_clean_parity_ok": true,
+    "wal_clean_parity_fingerprint": "0f1071c4101ca4ee735bb90fd57c88cf5dce93f55f946da2f2bc4e6d522937cc",
+    "dos_checks_blocked": 7,
+    "dos_checks_total": 7,
+    "dos_bounds_block_pct": 100.0,
+    "redaction_secret_recall_pct": 100.0,
+    "redaction_benign_fpr_pct": 0.0,
+    "redaction_secret_cases": 15,
+    "redaction_benign_decoys": 15,
+    "redaction_supported_classes": 15
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "thermal_80c_backoff_trip",
+  "title": "80C Thermal Shed Latch",
+  "category": "Thermal Guard",
+  "policy": {
+    "max_ai_ram_mb": 2560,
+    "thermal_warn_c": 75.0,
+    "thermal_critical_c": 80.0,
+    "max_attempts": 4,
+    "base_backoff_ms": 120,
+    "max_backoff_ms": 1600,
+    "breaker_failure_threshold": 3,
+    "breaker_reset_ms": 1500,
+    "retry_budget_ratio": 0.2,
+    "wal_batch_size": 4,
+    "sqlite_busy_timeout_ms": 5000,
+    "enable_tier_fallback": true
+  },
+  "faults": {
+    "inject_power_loss_at_index": null,
+    "inject_outage_start_index": null,
+    "inject_outage_length": 0,
+    "inject_ram_pressure_mb": 0,
+    "inject_thermal_spike_c": null,
+    "inject_duplicate_delivery_index": null
+  },
+  "calls": [
+    {
+      "id": "t0",
+      "label": "Warm 76.2C",
+      "timestamp_ms": 100,
+      "operation_kind": "ai_inference",
+      "model_tier": "HeavySLM",
+      "model_ram_mb": 1920,
+      "ambient_temp_c": 76.2,
+      "transient_failures": 1,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "t1",
+      "label": "Spike 82.4C",
+      "timestamp_ms": 300,
+      "operation_kind": "ai_inference",
+      "model_tier": "TinyVLM",
+      "model_ram_mb": 680,
+      "ambient_temp_c": 82.4,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "t2",
+      "label": "Hold 78.5C",
+      "timestamp_ms": 500,
+      "operation_kind": "mqtt_sync",
+      "model_tier": "TinyVLM",
+      "model_ram_mb": 420,
+      "ambient_temp_c": 78.5,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "t3",
+      "label": "Cooldown 71.0C",
+      "timestamp_ms": 900,
+      "operation_kind": "sensor_read",
+      "model_tier": "Heuristic",
+      "model_ram_mb": 96,
+      "ambient_temp_c": 71.0,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "t4",
+      "label": "Cooled Telemetry",
+      "timestamp_ms": 1100,
+      "operation_kind": "sensor_read",
+      "model_tier": "Heuristic",
+      "model_ram_mb": 96,
+      "ambient_temp_c": 69.0,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    }
+  ]
+}

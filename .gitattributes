@@ -1,0 +1,7 @@
+* text=auto
+backend/upstream_baseline/** text eol=lf
+backend/docs/openapi.json text eol=lf
+docs/test_metrics.json text eol=lf
+datasets/sample/** text eol=lf
+backend/pi_edge_resilience/bundled_samples/** text eol=lf
+*.png binary

@@ -1,0 +1,71 @@
+{
+  "id": "unbounded_backoff_dos_cap",
+  "title": "Non-Retryable Fail-Fast",
+  "category": "DoS Bounds",
+  "policy": {
+    "max_ai_ram_mb": 2560,
+    "thermal_warn_c": 75.0,
+    "thermal_critical_c": 80.0,
+    "max_attempts": 4,
+    "base_backoff_ms": 120,
+    "max_backoff_ms": 1600,
+    "breaker_failure_threshold": 4,
+    "breaker_reset_ms": 1500,
+    "retry_budget_ratio": 0.2,
+    "wal_batch_size": 4,
+    "sqlite_busy_timeout_ms": 5000,
+    "enable_tier_fallback": true
+  },
+  "faults": {
+    "inject_power_loss_at_index": null,
+    "inject_outage_start_index": null,
+    "inject_outage_length": 0,
+    "inject_ram_pressure_mb": 0,
+    "inject_thermal_spike_c": null,
+    "inject_duplicate_delivery_index": null
+  },
+  "calls": [
+    {
+      "id": "d0",
+      "label": "I2C Auth NACK",
+      "timestamp_ms": 100,
+      "operation_kind": "sensor_read",
+      "model_tier": "Heuristic",
+      "model_ram_mb": 96,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 0,
+      "non_retryable": true,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "d1",
+      "label": "HTTP 403 Reject",
+      "timestamp_ms": 220,
+      "operation_kind": "mqtt_sync",
+      "model_tier": "Heuristic",
+      "model_ram_mb": 96,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 0,
+      "non_retryable": true,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    },
+    {
+      "id": "d2",
+      "label": "Local TinyVLM OK",
+      "timestamp_ms": 340,
+      "operation_kind": "ai_inference",
+      "model_tier": "TinyVLM",
+      "model_ram_mb": 680,
+      "ambient_temp_c": 62.0,
+      "transient_failures": 0,
+      "non_retryable": false,
+      "side_effecting": false,
+      "idempotency_key": null,
+      "raw_payload": null
+    }
+  ]
+}

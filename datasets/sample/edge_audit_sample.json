@@ -1,0 +1,6 @@
+{
+  "idempotency_key": "pi4b-res-sample-001",
+  "record_replay": false,
+  "payload_text": "{\"ok\": true, \"model_tier\": \"TinyVLM\"}",
+  "log_text": "req=550e8400-e29b-41d4-a716-446655440000 breaker=CLOSED status=PASSED"
+}

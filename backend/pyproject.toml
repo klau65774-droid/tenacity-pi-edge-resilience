@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tenacity-pi-edge-resilience"
+version = "0.1.0"
+description = "Durable Raspberry Pi 4B (4 GB RAM) embedded AI retry, circuit-breaker, thermal/RAM fallback & SQLite WAL outbox engine built atop unmodified jd/tenacity"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "pydantic>=2.8.0",
+  "pydantic-settings>=2.4.0",
+  "PyYAML>=6.0.2",
+]
+
+[tool.hatch.build]
+include = [
+  "pi_edge_resilience/**/*.py",
+  "pi_edge_resilience/bundled_samples/*",
+  "upstream_baseline/**/*",
+  "LICENSE",
+  "README.md",
+]
+exclude = [
+  "**/__pycache__/**",
+  "**/*.pyc",
+  "**/*.pyo",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["pi_edge_resilience"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"upstream_baseline" = "pi_edge_resilience/_bundled_upstream"
+"LICENSE" = "pi_edge_resilience/_licenses/LICENSE"
+"upstream_baseline/LICENSE" = "pi_edge_resilience/_licenses/UPSTREAM_LICENSE"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+disallow_any_generics = true
+exclude = ["upstream_baseline"]

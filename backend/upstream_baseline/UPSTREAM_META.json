@@ -1,0 +1,124 @@
+{
+  "excluded_optional_tests": [
+    "tests/test_tornado.py"
+  ],
+  "file_count": 22,
+  "files": {
+    "LICENSE": {
+      "bytes": 11357,
+      "git_blob_sha1": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "README.rst": {
+      "bytes": 20,
+      "git_blob_sha1": "c560c7886d9e6f283a4cb0d1d56acc242d85e3f7",
+      "sha256": "1e3ed06e90fe3bf5ecf311ac1bd22215144cfc8c0924f5e05e3394573d630ceb"
+    },
+    "pyproject.toml": {
+      "bytes": 4126,
+      "git_blob_sha1": "35e5baab78b8fe625de6385dfc543c471d345137",
+      "sha256": "cf218fa7144ebaa4e1d69f7ffc1cbbbd6f28e136e0708908682717a9548ae941"
+    },
+    "tenacity/__init__.py": {
+      "bytes": 29653,
+      "git_blob_sha1": "89eeca6e2bb8b0c36320e4b497e7e78d530aa64b",
+      "sha256": "9c050f8f59801a5bfb5a1738dd75d4ee544f368481e068268571c266e2b96577"
+    },
+    "tenacity/_utils.py": {
+      "bytes": 4094,
+      "git_blob_sha1": "96c9e99f250b27c9e4b2657584dc1ed2bb572d79",
+      "sha256": "6ecccb8012d314f5000d75a5a01a1e3257ab1a3d727a21b457e2c922fbe3e79e"
+    },
+    "tenacity/after.py": {
+      "bytes": 1516,
+      "git_blob_sha1": "8e380681801ee908f50ecc7f195c3aa63d0c62ec",
+      "sha256": "7ba2aec841d36f880c998f6f2030695db2f4d9bd0ec858273a7b3443a3b429fa"
+    },
+    "tenacity/asyncio/__init__.py": {
+      "bytes": 9234,
+      "git_blob_sha1": "27bd2f8efccbc9746ae268c14f56e1de296902a3",
+      "sha256": "40cfb868e1a035bb3c0d890502585b9f0265cf1c3d07dc62b9cd7007c2fc93cf"
+    },
+    "tenacity/asyncio/retry.py": {
+      "bytes": 4835,
+      "git_blob_sha1": "c248070610ca72d0d6a4c91a22645ad03d77edf0",
+      "sha256": "af1d7dc2e951639ad9981ca724b9e484a800d7546d0777edfc2787be6e27310a"
+    },
+    "tenacity/before.py": {
+      "bytes": 1354,
+      "git_blob_sha1": "89b867ee8e591bff02fd07138a1536880333e003",
+      "sha256": "7db2c269be3697181f9ed6267a5b58052d58f615fd18a61e02972cbb3dbcc32e"
+    },
+    "tenacity/before_sleep.py": {
+      "bytes": 2190,
+      "git_blob_sha1": "13d5656de4912e934385a4cba2aa2ce7b333500d",
+      "sha256": "4679592140a66a2692b2e070ac0e9076c6cc6093effe073bada55497ac1e2f5f"
+    },
+    "tenacity/nap.py": {
+      "bytes": 1373,
+      "git_blob_sha1": "44fd94ae359c1900928bb7fe3674571532294524",
+      "sha256": "3cf785c410dd6d4cbf5de5be03e8e9b2a61ef4bb7709c230afe4eff95629be6c"
+    },
+    "tenacity/py.typed": {
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tenacity/retry.py": {
+      "bytes": 10442,
+      "git_blob_sha1": "dc7beab65cbedf62563c1d143cda64255929bf62",
+      "sha256": "04b41b9a78df02c9143a0199ac5437656f680f42a644edde1b7bfad471925e77"
+    },
+    "tenacity/stop.py": {
+      "bytes": 4235,
+      "git_blob_sha1": "c1f51ea98b6b02750e09ae2da411e6416e0d384b",
+      "sha256": "bd4b852e18e886fc271da51760c39fe49ff4174f916f07f3565c280f4f2d2c71"
+    },
+    "tenacity/tornadoweb.py": {
+      "bytes": 2142,
+      "git_blob_sha1": "717107be79ab967db48cbbc1a1e0e06b8dc4074a",
+      "sha256": "84e90c180d40ed1e96b29c7607bef40b9f9e840f823c3e883a4d32c8efdfa91d"
+    },
+    "tenacity/wait.py": {
+      "bytes": 11543,
+      "git_blob_sha1": "6607e4fd94f780a67f827a348e8b8c99c7229134",
+      "sha256": "fab8c53ae00dda64008a70c03654f22e059f3d697c3c8a6029513910fa7179fc"
+    },
+    "tests/__init__.py": {
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/test_after.py": {
+      "bytes": 3086,
+      "git_blob_sha1": "86a6e408aac81871f3c32262da36372882d161c1",
+      "sha256": "082d08f27ffedae88e4ad1f294b832440b82fce7744b1f98886b8647bfe9e4b3"
+    },
+    "tests/test_asyncio.py": {
+      "bytes": 20847,
+      "git_blob_sha1": "21c4e9368a43979bc820ba5bf5a46427dbe154df",
+      "sha256": "d81e63c69f92a33868bac1e4393b7e30c14c11749ff8cc1c6e41c7ed8acfdb5c"
+    },
+    "tests/test_issue_478.py": {
+      "bytes": 3217,
+      "git_blob_sha1": "a85894365f97efbc6cd6fd4848ab8c42b44f09ae",
+      "sha256": "e210b722898a635d3f758fab25e7f9fa2fd6f0c6ef7b89a74320adea20a2ceba"
+    },
+    "tests/test_tenacity.py": {
+      "bytes": 89337,
+      "git_blob_sha1": "577720ec7cf0a48b9b2909e45ddde29235f460ac",
+      "sha256": "6db295bfd2cce3abea8d970e40450dff573a411e1b2b1bdfec272ed7cb20c0d7"
+    },
+    "tests/test_utils.py": {
+      "bytes": 2039,
+      "git_blob_sha1": "50a0e3dbe426a166363c0c004b854f09592348a7",
+      "sha256": "3032069682f3796aa2a66ea970de2f2901164422c9b67a557259bc82860ac856"
+    }
+  },
+  "meta_sha256": "faafd1ef79444bc22245f79c101e3a7b54c2c2d89c66d6add13b127520e235b1",
+  "total_bytes": 216640,
+  "upstream_commit": "72a0d432ffbd14ef7f5d8d41798a3c296db53cfd",
+  "upstream_license": "Apache-2.0",
+  "upstream_owner_type": "User",
+  "upstream_repo": "https://github.com/jd/tenacity"
+}
